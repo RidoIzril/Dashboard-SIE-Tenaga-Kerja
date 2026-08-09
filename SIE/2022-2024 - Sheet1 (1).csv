@@ -1,0 +1,529 @@
+"No,Jenis,Provinsi,Tahun,Nilai"
+"1,Berusaha Sendiri,ACEH,2022,1137562"
+"2,Berusaha Sendiri,ACEH,2023,1207716"
+"3,Berusaha Sendiri,ACEH,2024,1231277"
+"4,Berusaha Dibantu Buruh Tidak Tetap,ACEH,2022,697501"
+"5,Berusaha Dibantu Buruh Tidak Tetap,ACEH,2023,700572"
+"6,Berusaha Dibantu Buruh Tidak Tetap,ACEH,2024,709350"
+"7,Berusaha Dibantu Buruh Tetap,ACEH,2022,177916"
+"8,Berusaha Dibantu Buruh Tetap,ACEH,2023,202712"
+"9,Berusaha Dibantu Buruh Tetap,ACEH,2024,227791"
+"10,Buruh/Karyawan/Pegawai,ACEH,2022,1670292"
+"11,Buruh/Karyawan/Pegawai,ACEH,2023,1624871"
+"12,Buruh/Karyawan/Pegawai,ACEH,2024,1675032"
+"13,Pekerja Bebas Pertanian,ACEH,2022,256560"
+"14,Pekerja Bebas Pertanian,ACEH,2023,225416"
+"15,Pekerja Bebas Pertanian,ACEH,2024,245917"
+"16,Pekerja Bebas Non Pertanian,ACEH,2022,204781"
+"17,Pekerja Bebas Non Pertanian,ACEH,2023,250944"
+"18,Pekerja Bebas Non Pertanian,ACEH,2024,224026"
+"19,Pekerja Keluarga Tak Dibayar,ACEH,2022,615048"
+"20,Pekerja Keluarga Tak Dibayar,ACEH,2023,685070"
+"21,Pekerja Keluarga Tak Dibayar,ACEH,2024,649348"
+"22,Total,ACEH,2022,4759660"
+"23,Total,ACEH,2023,4897301"
+"24,Total,ACEH,2024,4927741"
+"25,Berusaha Sendiri,KALIMANTAN BARAT,2022,1125450"
+"26,Berusaha Sendiri,KALIMANTAN BARAT,2023,1177809"
+"27,Berusaha Sendiri,KALIMANTAN BARAT,2024,1205542"
+"28,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN BARAT,2022,900277"
+"29,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN BARAT,2023,892357"
+"30,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN BARAT,2024,834293"
+"31,Berusaha Dibantu Buruh Tetap,KALIMANTAN BARAT,2022,171164"
+"32,Berusaha Dibantu Buruh Tetap,KALIMANTAN BARAT,2023,176333"
+"33,Berusaha Dibantu Buruh Tetap,KALIMANTAN BARAT,2024,199233"
+"34,Buruh/Karyawan/Pegawai,KALIMANTAN BARAT,2022,1973506"
+"35,Buruh/Karyawan/Pegawai,KALIMANTAN BARAT,2023,2115000"
+"36,Buruh/Karyawan/Pegawai,KALIMANTAN BARAT,2024,2194168"
+"37,Pekerja Bebas Pertanian,KALIMANTAN BARAT,2022,161738"
+"38,Pekerja Bebas Pertanian,KALIMANTAN BARAT,2023,133284"
+"39,Pekerja Bebas Pertanian,KALIMANTAN BARAT,2024,181123"
+"40,Pekerja Bebas Non Pertanian,KALIMANTAN BARAT,2022,185259"
+"41,Pekerja Bebas Non Pertanian,KALIMANTAN BARAT,2023,141467"
+"42,Pekerja Bebas Non Pertanian,KALIMANTAN BARAT,2024,194917"
+"43,Pekerja Keluarga Tak Dibayar,KALIMANTAN BARAT,2022,765837"
+"44,Pekerja Keluarga Tak Dibayar,KALIMANTAN BARAT,2023,869303"
+"45,Pekerja Keluarga Tak Dibayar,KALIMANTAN BARAT,2024,809163"
+"46,Total,KALIMANTAN BARAT,2022,5285231"
+"47,Total,KALIMANTAN BARAT,2023,5350553"
+"48,Total,KALIMANTAN BARAT,2024,5436416"
+"49,Berusaha Sendiri,KALIMANTAN TENGAH,2022,662095"
+"50,Berusaha Sendiri,KALIMANTAN TENGAH,2023,690187"
+"51,Berusaha Sendiri,KALIMANTAN TENGAH,2024,659444"
+"52,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN TENGAH,2022,332015"
+"53,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN TENGAH,2023,278098"
+"54,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN TENGAH,2024,290906"
+"55,Berusaha Dibantu Buruh Tetap,KALIMANTAN TENGAH,2022,75567"
+"56,Berusaha Dibantu Buruh Tetap,KALIMANTAN TENGAH,2023,86866"
+"57,Berusaha Dibantu Buruh Tetap,KALIMANTAN TENGAH,2024,101858"
+"58,Buruh/Karyawan/Pegawai,KALIMANTAN TENGAH,2022,1142280"
+"59,Buruh/Karyawan/Pegawai,KALIMANTAN TENGAH,2023,1259058"
+"60,Buruh/Karyawan/Pegawai,KALIMANTAN TENGAH,2024,1287226"
+"61,Pekerja Bebas Pertanian,KALIMANTAN TENGAH,2022,69271"
+"62,Pekerja Bebas Pertanian,KALIMANTAN TENGAH,2023,54808"
+"63,Pekerja Bebas Pertanian,KALIMANTAN TENGAH,2024,66725"
+"64,Pekerja Bebas Non Pertanian,KALIMANTAN TENGAH,2022,89025"
+"65,Pekerja Bebas Non Pertanian,KALIMANTAN TENGAH,2023,69363"
+"66,Pekerja Bebas Non Pertanian,KALIMANTAN TENGAH,2024,75828"
+"67,Pekerja Keluarga Tak Dibayar,KALIMANTAN TENGAH,2022,291222"
+"68,Pekerja Keluarga Tak Dibayar,KALIMANTAN TENGAH,2023,295967"
+"69,Pekerja Keluarga Tak Dibayar,KALIMANTAN TENGAH,2024,300120"
+"70,Total,KALIMANTAN TENGAH,2022,3685475"
+"71,Total,KALIMANTAN TENGAH,2023,3455447"
+"72,Total,KALIMANTAN TENGAH,2024,3680287"
+"73,Berusaha Sendiri,KALIMANTAN SELATAN,2022,1026168"
+"74,Berusaha Sendiri,KALIMANTAN SELATAN,2023,1052199"
+"75,Berusaha Sendiri,KALIMANTAN SELATAN,2024,1017974"
+"76,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN SELATAN,2022,621941"
+"77,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN SELATAN,2023,565531"
+"78,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN SELATAN,2024,534850"
+"79,Berusaha Dibantu Buruh Tetap,KALIMANTAN SELATAN,2022,116221"
+"80,Berusaha Dibantu Buruh Tetap,KALIMANTAN SELATAN,2023,109361"
+"81,Berusaha Dibantu Buruh Tetap,KALIMANTAN SELATAN,2024,134236"
+"82,Buruh/Karyawan/Pegawai,KALIMANTAN SELATAN,2022,1667535"
+"83,Buruh/Karyawan/Pegawai,KALIMANTAN SELATAN,2023,1717939"
+"84,Buruh/Karyawan/Pegawai,KALIMANTAN SELATAN,2024,1805071"
+"85,Pekerja Bebas Pertanian,KALIMANTAN SELATAN,2022,47080"
+"86,Pekerja Bebas Pertanian,KALIMANTAN SELATAN,2023,76132"
+"87,Pekerja Bebas Pertanian,KALIMANTAN SELATAN,2024,57297"
+"88,Pekerja Bebas Non Pertanian,KALIMANTAN SELATAN,2022,118909"
+"89,Pekerja Bebas Non Pertanian,KALIMANTAN SELATAN,2023,119379"
+"90,Pekerja Bebas Non Pertanian,KALIMANTAN SELATAN,2024,95758"
+"91,Pekerja Keluarga Tak Dibayar,KALIMANTAN SELATAN,2022,534202"
+"92,Pekerja Keluarga Tak Dibayar,KALIMANTAN SELATAN,2023,515128"
+"93,Pekerja Keluarga Tak Dibayar,KALIMANTAN SELATAN,2024,582478"
+"94,Total,KALIMANTAN SELATAN,2022,4089056"
+"95,Total,KALIMANTAN SELATAN,2023,3625669"
+"96,Total,KALIMANTAN SELATAN,2024,4231664"
+"97,Berusaha Sendiri,KALIMANTAN TIMUR,2022,761048"
+"98,Berusaha Sendiri,KALIMANTAN TIMUR,2023,855670"
+"99,Berusaha Sendiri,KALIMANTAN TIMUR,2024,866398"
+"100,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN TIMUR,2022,336351"
+"101,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN TIMUR,2023,333360"
+"102,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN TIMUR,2024,339412"
+"103,Berusaha Dibantu Buruh Tetap,KALIMANTAN TIMUR,2022,158598"
+"104,Berusaha Dibantu Buruh Tetap,KALIMANTAN TIMUR,2023,122829"
+"105,Berusaha Dibantu Buruh Tetap,KALIMANTAN TIMUR,2024,147734"
+"106,Buruh/Karyawan/Pegawai,KALIMANTAN TIMUR,2022,1805920"
+"107,Buruh/Karyawan/Pegawai,KALIMANTAN TIMUR,2023,1872207"
+"108,Buruh/Karyawan/Pegawai,KALIMANTAN TIMUR,2024,1998602"
+"109,Pekerja Bebas Pertanian,KALIMANTAN TIMUR,2022,47339"
+"110,Pekerja Bebas Pertanian,KALIMANTAN TIMUR,2023,38837"
+"111,Pekerja Bebas Pertanian,KALIMANTAN TIMUR,2024,48117"
+"112,Pekerja Bebas Non Pertanian,KALIMANTAN TIMUR,2022,97098"
+"113,Pekerja Bebas Non Pertanian,KALIMANTAN TIMUR,2023,90305"
+"114,Pekerja Bebas Non Pertanian,KALIMANTAN TIMUR,2024,91691"
+"115,Pekerja Keluarga Tak Dibayar,KALIMANTAN TIMUR,2022,323001"
+"116,Pekerja Keluarga Tak Dibayar,KALIMANTAN TIMUR,2023,343059"
+"117,Pekerja Keluarga Tak Dibayar,KALIMANTAN TIMUR,2024,378487"
+"118,Total,KALIMANTAN TIMUR,2022,3516355"
+"119,Total,KALIMANTAN TIMUR,2023,3546267"
+"120,Total,KALIMANTAN TIMUR,2024,3739441"
+"121,Berusaha Sendiri,KALIMANTAN UTARA,2022,143640"
+"122,Berusaha Sendiri,KALIMANTAN UTARA,2023,139959"
+"123,Berusaha Sendiri,KALIMANTAN UTARA,2024,153025"
+"124,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN UTARA,2022,74733"
+"125,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN UTARA,2023,99252"
+"126,Berusaha Dibantu Buruh Tidak Tetap,KALIMANTAN UTARA,2024,84334"
+"127,Berusaha Dibantu Buruh Tetap,KALIMANTAN UTARA,2022,26171"
+"128,Berusaha Dibantu Buruh Tetap,KALIMANTAN UTARA,2023,29262"
+"129,Berusaha Dibantu Buruh Tetap,KALIMANTAN UTARA,2024,26989"
+"130,Buruh/Karyawan/Pegawai,KALIMANTAN UTARA,2022,321496"
+"131,Buruh/Karyawan/Pegawai,KALIMANTAN UTARA,2023,311743"
+"132,Buruh/Karyawan/Pegawai,KALIMANTAN UTARA,2024,336942"
+"133,Pekerja Bebas Pertanian,KALIMANTAN UTARA,2022,18531"
+"134,Pekerja Bebas Pertanian,KALIMANTAN UTARA,2023,30893"
+"135,Pekerja Bebas Pertanian,KALIMANTAN UTARA,2024,14546"
+"136,Pekerja Bebas Non Pertanian,KALIMANTAN UTARA,2022,19373"
+"137,Pekerja Bebas Non Pertanian,KALIMANTAN UTARA,2023,17432"
+"138,Pekerja Bebas Non Pertanian,KALIMANTAN UTARA,2024,13294"
+"139,Pekerja Keluarga Tak Dibayar,KALIMANTAN UTARA,2022,83758"
+"140,Pekerja Keluarga Tak Dibayar,KALIMANTAN UTARA,2023,101506"
+"141,Pekerja Keluarga Tak Dibayar,KALIMANTAN UTARA,2024,93295"
+"142,Total,KALIMANTAN UTARA,2022,677702"
+"143,Total,KALIMANTAN UTARA,2023,712047"
+"144,Total,KALIMANTAN UTARA,2024,720425"
+"145,Berusaha Sendiri,SULAWESI UTARA,2022,719367"
+"146,Berusaha Sendiri,SULAWESI UTARA,2023,782318"
+"147,Berusaha Sendiri,SULAWESI UTARA,2024,751119"
+"148,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI UTARA,2022,230769"
+"149,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI UTARA,2023,219401"
+"150,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI UTARA,2024,217497"
+"151,Berusaha Dibantu Buruh Tetap,SULAWESI UTARA,2022,60893"
+"152,Berusaha Dibantu Buruh Tetap,SULAWESI UTARA,2023,62939"
+"153,Berusaha Dibantu Buruh Tetap,SULAWESI UTARA,2024,67910"
+"154,Buruh/Karyawan/Pegawai,SULAWESI UTARA,2022,853537"
+"155,Buruh/Karyawan/Pegawai,SULAWESI UTARA,2023,963304"
+"156,Buruh/Karyawan/Pegawai,SULAWESI UTARA,2024,1044748"
+"157,Pekerja Bebas Pertanian,SULAWESI UTARA,2022,106504"
+"158,Pekerja Bebas Pertanian,SULAWESI UTARA,2023,95354"
+"159,Pekerja Bebas Pertanian,SULAWESI UTARA,2024,134187"
+"160,Pekerja Bebas Non Pertanian,SULAWESI UTARA,2022,174502"
+"161,Pekerja Bebas Non Pertanian,SULAWESI UTARA,2023,157189"
+"162,Pekerja Bebas Non Pertanian,SULAWESI UTARA,2024,120920"
+"163,Pekerja Keluarga Tak Dibayar,SULAWESI UTARA,2022,201470"
+"164,Pekerja Keluarga Tak Dibayar,SULAWESI UTARA,2023,200304"
+"165,Pekerja Keluarga Tak Dibayar,SULAWESI UTARA,2024,226641"
+"166,Total,SULAWESI UTARA,2022,2345042"
+"167,Total,SULAWESI UTARA,2023,2485809"
+"168,Total,SULAWESI UTARA,2024,2570122"
+"169,Berusaha Sendiri,SULAWESI TENGAH,2022,731780"
+"170,Berusaha Sendiri,SULAWESI TENGAH,2023,741869"
+"171,Berusaha Sendiri,SULAWESI TENGAH,2024,746926"
+"172,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI TENGAH,2022,564238"
+"173,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI TENGAH,2023,546088"
+"174,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI TENGAH,2024,555116"
+"175,Berusaha Dibantu Buruh Tetap,SULAWESI TENGAH,2022,84414"
+"176,Berusaha Dibantu Buruh Tetap,SULAWESI TENGAH,2023,121235"
+"177,Berusaha Dibantu Buruh Tetap,SULAWESI TENGAH,2024,103477"
+"178,Buruh/Karyawan/Pegawai,SULAWESI TENGAH,2022,935638"
+"179,Buruh/Karyawan/Pegawai,SULAWESI TENGAH,2023,914376"
+"180,Buruh/Karyawan/Pegawai,SULAWESI TENGAH,2024,972368"
+"181,Pekerja Bebas Pertanian,SULAWESI TENGAH,2022,143436"
+"182,Pekerja Bebas Pertanian,SULAWESI TENGAH,2023,111197"
+"183,Pekerja Bebas Pertanian,SULAWESI TENGAH,2024,134272"
+"184,Pekerja Bebas Non Pertanian,SULAWESI TENGAH,2022,132278"
+"185,Pekerja Bebas Non Pertanian,SULAWESI TENGAH,2023,113872"
+"186,Pekerja Bebas Non Pertanian,SULAWESI TENGAH,2024,108661"
+"187,Pekerja Keluarga Tak Dibayar,SULAWESI TENGAH,2022,521961"
+"188,Pekerja Keluarga Tak Dibayar,SULAWESI TENGAH,2023,541011"
+"189,Pekerja Keluarga Tak Dibayar,SULAWESI TENGAH,2024,503494"
+"190,Total,SULAWESI TENGAH,2022,2635745"
+"191,Total,SULAWESI TENGAH,2023,3083648"
+"192,Total,SULAWESI TENGAH,2024,3137314"
+"193,Berusaha Sendiri,SULAWESI SELATAN,2022,1774674"
+"194,Berusaha Sendiri,SULAWESI SELATAN,2023,1888133"
+"195,Berusaha Sendiri,SULAWESI SELATAN,2024,1865965"
+"196,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI SELATAN,2022,1733983"
+"197,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI SELATAN,2023,1661980"
+"198,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI SELATAN,2024,1581266"
+"199,Berusaha Dibantu Buruh Tetap,SULAWESI SELATAN,2022,341139"
+"200,Berusaha Dibantu Buruh Tetap,SULAWESI SELATAN,2023,289437"
+"201,Berusaha Dibantu Buruh Tetap,SULAWESI SELATAN,2024,333199"
+"202,Buruh/Karyawan/Pegawai,SULAWESI SELATAN,2022,2941295"
+"203,Buruh/Karyawan/Pegawai,SULAWESI SELATAN,2023,3050664"
+"204,Buruh/Karyawan/Pegawai,SULAWESI SELATAN,2024,3348924"
+"205,Pekerja Bebas Pertanian,SULAWESI SELATAN,2022,206838"
+"206,Pekerja Bebas Pertanian,SULAWESI SELATAN,2023,173999"
+"207,Pekerja Bebas Pertanian,SULAWESI SELATAN,2024,211899"
+"208,Pekerja Bebas Non Pertanian,SULAWESI SELATAN,2022,228489"
+"209,Pekerja Bebas Non Pertanian,SULAWESI SELATAN,2023,263310"
+"210,Pekerja Bebas Non Pertanian,SULAWESI SELATAN,2024,297846"
+"211,Pekerja Keluarga Tak Dibayar,SULAWESI SELATAN,2022,1455349"
+"212,Pekerja Keluarga Tak Dibayar,SULAWESI SELATAN,2023,1479319"
+"213,Pekerja Keluarga Tak Dibayar,SULAWESI SELATAN,2024,1519130"
+"214,Total,SULAWESI SELATAN,2022,8730467"
+"215,Total,SULAWESI SELATAN,2023,8608842"
+"216,Total,SULAWESI SELATAN,2024,9190229"
+"217,Berusaha Sendiri,SULAWESI TENGGARA,2022,571296"
+"218,Berusaha Sendiri,SULAWESI TENGGARA,2023,645080"
+"219,Berusaha Sendiri,SULAWESI TENGGARA,2024,650372"
+"220,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI TENGGARA,2022,461455"
+"221,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI TENGGARA,2023,445905"
+"222,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI TENGGARA,2024,486891"
+"223,Berusaha Dibantu Buruh Tetap,SULAWESI TENGGARA,2022,99714"
+"224,Berusaha Dibantu Buruh Tetap,SULAWESI TENGGARA,2023,89752"
+"225,Berusaha Dibantu Buruh Tetap,SULAWESI TENGGARA,2024,87613"
+"226,Buruh/Karyawan/Pegawai,SULAWESI TENGGARA,2022,907926"
+"227,Buruh/Karyawan/Pegawai,SULAWESI TENGGARA,2023,901274"
+"228,Buruh/Karyawan/Pegawai,SULAWESI TENGGARA,2024,924529"
+"229,Pekerja Bebas Pertanian,SULAWESI TENGGARA,2022,43538"
+"230,Pekerja Bebas Pertanian,SULAWESI TENGGARA,2023,25329"
+"231,Pekerja Bebas Pertanian,SULAWESI TENGGARA,2024,43364"
+"232,Pekerja Bebas Non Pertanian,SULAWESI TENGGARA,2022,83225"
+"233,Pekerja Bebas Non Pertanian,SULAWESI TENGGARA,2023,90238"
+"234,Pekerja Bebas Non Pertanian,SULAWESI TENGGARA,2024,65109"
+"235,Pekerja Keluarga Tak Dibayar,SULAWESI TENGGARA,2022,400677"
+"236,Pekerja Keluarga Tak Dibayar,SULAWESI TENGGARA,2023,435694"
+"237,Pekerja Keluarga Tak Dibayar,SULAWESI TENGGARA,2024,528025"
+"238,Total,SULAWESI TENGGARA,2022,2518851"
+"239,Total,SULAWESI TENGGARA,2023,2500272"
+"240,Total,SULAWESI TENGGARA,2024,2874903"
+"241,Berusaha Sendiri,GORONTALO,2022,282937"
+"242,Berusaha Sendiri,GORONTALO,2023,329363"
+"243,Berusaha Sendiri,GORONTALO,2024,327730"
+"244,Berusaha Dibantu Buruh Tidak Tetap,GORONTALO,2022,220844"
+"245,Berusaha Dibantu Buruh Tidak Tetap,GORONTALO,2023,228620"
+"246,Berusaha Dibantu Buruh Tidak Tetap,GORONTALO,2024,203761"
+"247,Berusaha Dibantu Buruh Tetap,GORONTALO,2022,38845"
+"248,Berusaha Dibantu Buruh Tetap,GORONTALO,2023,28367"
+"249,Berusaha Dibantu Buruh Tetap,GORONTALO,2024,37261"
+"250,Buruh/Karyawan/Pegawai,GORONTALO,2022,398494"
+"251,Buruh/Karyawan/Pegawai,GORONTALO,2023,388335"
+"252,Buruh/Karyawan/Pegawai,GORONTALO,2024,422930"
+"253,Pekerja Bebas Pertanian,GORONTALO,2022,64091"
+"254,Pekerja Bebas Pertanian,GORONTALO,2023,81024"
+"255,Pekerja Bebas Pertanian,GORONTALO,2024,70025"
+"256,Pekerja Bebas Non Pertanian,GORONTALO,2022,58063"
+"257,Pekerja Bebas Non Pertanian,GORONTALO,2023,470103"
+"258,Pekerja Bebas Non Pertanian,GORONTALO,2024,52083"
+"259,Pekerja Keluarga Tak Dibayar,GORONTALO,2022,139123"
+"260,Pekerja Keluarga Tak Dibayar,GORONTALO,2023,151638"
+"261,Pekerja Keluarga Tak Dibayar,GORONTALO,2024,151857"
+"262,Total,GORONTALO,2022,1140397"
+"263,Total,GORONTALO,2023,1250450"
+"264,Total,GORONTALO,2024,1244647"
+"265,Berusaha Sendiri,SULAWESI BARAT,2022,286810"
+"266,Berusaha Sendiri,SULAWESI BARAT,2023,342196"
+"267,Berusaha Sendiri,SULAWESI BARAT,2024,347679"
+"268,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI BARAT,2022,365779"
+"269,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI BARAT,2023,329357"
+"270,Berusaha Dibantu Buruh Tidak Tetap,SULAWESI BARAT,2024,309417"
+"271,Berusaha Dibantu Buruh Tetap,SULAWESI BARAT,2022,21509"
+"272,Berusaha Dibantu Buruh Tetap,SULAWESI BARAT,2023,43934"
+"273,Berusaha Dibantu Buruh Tetap,SULAWESI BARAT,2024,42110"
+"274,Buruh/Karyawan/Pegawai,SULAWESI BARAT,2022,321415"
+"275,Buruh/Karyawan/Pegawai,SULAWESI BARAT,2023,373325"
+"276,Buruh/Karyawan/Pegawai,SULAWESI BARAT,2024,402228"
+"277,Pekerja Bebas Pertanian,SULAWESI BARAT,2022,54784"
+"278,Pekerja Bebas Pertanian,SULAWESI BARAT,2023,41269"
+"279,Pekerja Bebas Pertanian,SULAWESI BARAT,2024,70054"
+"280,Pekerja Bebas Non Pertanian,SULAWESI BARAT,2022,56202"
+"281,Pekerja Bebas Non Pertanian,SULAWESI BARAT,2023,36785"
+"282,Pekerja Bebas Non Pertanian,SULAWESI BARAT,2024,36116"
+"283,Pekerja Keluarga Tak Dibayar,SULAWESI BARAT,2022,320018"
+"284,Pekerja Keluarga Tak Dibayar,SULAWESI BARAT,2023,272288"
+"285,Pekerja Keluarga Tak Dibayar,SULAWESI BARAT,2024,299807"
+"286,Total,SULAWESI BARAT,2022,1419517"
+"287,Total,SULAWESI BARAT,2023,1397154"
+"288,Total,SULAWESI BARAT,2024,1800611"
+289,Berusaha Sendiri,MALUKU,2022,500794
+290,Berusaha Sendiri,MALUKU,2023,508452
+291,Berusaha Sendiri,MALUKU,2024,550628
+292,Berusaha Dibantu Buruh Tidak Tetap,MALUKU,2022,237643
+293,Berusaha Dibantu Buruh Tidak Tetap,MALUKU,2023,273743
+294,Berusaha Dibantu Buruh Tidak Tetap,MALUKU,2024,244740
+295,Berusaha Dibantu Buruh Tetap,MALUKU,2022,37711
+296,Berusaha Dibantu Buruh Tetap,MALUKU,2023,42056
+297,Berusaha Dibantu Buruh Tetap,MALUKU,2024,43761
+298,Buruh/Karyawan/Pegawai,MALUKU,2022,556175
+299,Buruh/Karyawan/Pegawai,MALUKU,2023,547409
+300,Buruh/Karyawan/Pegawai,MALUKU,2024,591008
+301,Pekerja Bebas Pertanian,MALUKU,2022,13400
+302,Pekerja Bebas Pertanian,MALUKU,2023,13308
+303,Pekerja Bebas Pertanian,MALUKU,2024,28012
+304,Pekerja Bebas Non Pertanian,MALUKU,2022,46304
+305,Pekerja Bebas Non Pertanian,MALUKU,2023,39528
+306,Pekerja Bebas Non Pertanian,MALUKU,2024,37723
+307,Pekerja Keluarga Tak Dibayar,MALUKU,2022,237196
+308,Pekerja Keluarga Tak Dibayar,MALUKU,2023,275679
+309,Pekerja Keluarga Tak Dibayar,MALUKU,2024,304388
+310,Total,MALUKU,2022,1603223
+311,Total,MALUKU,2023,1705175
+312,Total,MALUKU,2024,2094160
+313,Berusaha Sendiri,MALUKU UTARA,2022,313323
+314,Berusaha Sendiri,MALUKU UTARA,2023,338372
+315,Berusaha Sendiri,MALUKU UTARA,2024,333163
+316,Berusaha Dibantu Buruh Tidak Tetap,MALUKU UTARA,2022,207799
+317,Berusaha Dibantu Buruh Tidak Tetap,MALUKU UTARA,2023,220109
+318,Berusaha Dibantu Buruh Tidak Tetap,MALUKU UTARA,2024,219346
+319,Berusaha Dibantu Buruh Tetap,MALUKU UTARA,2022,37161
+320,Berusaha Dibantu Buruh Tetap,MALUKU UTARA,2023,27073
+321,Berusaha Dibantu Buruh Tetap,MALUKU UTARA,2024,34065
+322,Buruh/Karyawan/Pegawai,MALUKU UTARA,2022,383131
+323,Buruh/Karyawan/Pegawai,MALUKU UTARA,2023,386641
+324,Buruh/Karyawan/Pegawai,MALUKU UTARA,2024,437305
+325,Pekerja Bebas Pertanian,MALUKU UTARA,2022,25011
+326,Pekerja Bebas Pertanian,MALUKU UTARA,2023,21849
+327,Pekerja Bebas Pertanian,MALUKU UTARA,2024,13612
+328,Pekerja Bebas Non Pertanian,MALUKU UTARA,2022,49368
+329,Pekerja Bebas Non Pertanian,MALUKU UTARA,2023,47786
+330,Pekerja Bebas Non Pertanian,MALUKU UTARA,2024,40300
+331,Pekerja Keluarga Tak Dibayar,MALUKU UTARA,2022,172416
+332,Pekerja Keluarga Tak Dibayar,MALUKU UTARA,2023,209100
+333,Pekerja Keluarga Tak Dibayar,MALUKU UTARA,2024,225744
+334,Total,MALUKU UTARA,2022,1181209
+335,Total,MALUKU UTARA,2023,1251930
+336,Total,MALUKU UTARA,2024,1321535
+337,Berusaha Sendiri,PAPUA BARAT,2022,242656
+338,Berusaha Sendiri,PAPUA BARAT,2023,317343
+339,Berusaha Sendiri,PAPUA BARAT,2024,159643
+340,Berusaha Dibantu Buruh Tidak Tetap,PAPUA BARAT,2022,176707
+341,Berusaha Dibantu Buruh Tidak Tetap,PAPUA BARAT,2023,150197
+342,Berusaha Dibantu Buruh Tidak Tetap,PAPUA BARAT,2024,88677
+343,Berusaha Dibantu Buruh Tetap,PAPUA BARAT,2022,16567
+344,Berusaha Dibantu Buruh Tetap,PAPUA BARAT,2023,23730
+345,Berusaha Dibantu Buruh Tetap,PAPUA BARAT,2024,8528
+346,Buruh/Karyawan/Pegawai,PAPUA BARAT,2022,402079
+347,Buruh/Karyawan/Pegawai,PAPUA BARAT,2023,446940
+348,Buruh/Karyawan/Pegawai,PAPUA BARAT,2024,196651
+349,Pekerja Bebas Pertanian,PAPUA BARAT,2022,2565
+350,Pekerja Bebas Pertanian,PAPUA BARAT,2023,4365
+351,Pekerja Bebas Pertanian,PAPUA BARAT,2024,2555
+352,Pekerja Bebas Non Pertanian,PAPUA BARAT,2022,24236
+353,Pekerja Bebas Non Pertanian,PAPUA BARAT,2023,15548
+354,Pekerja Bebas Non Pertanian,PAPUA BARAT,2024,11374
+355,Pekerja Keluarga Tak Dibayar,PAPUA BARAT,2022,195009
+356,Pekerja Keluarga Tak Dibayar,PAPUA BARAT,2023,190900
+357,Pekerja Keluarga Tak Dibayar,PAPUA BARAT,2024,127116
+358,Total,PAPUA BARAT,2022,1067819
+359,Total,PAPUA BARAT,2023,1149023
+360,Total,PAPUA BARAT,2024,594044
+361,Berusaha Sendiri,PAPUA BARAT DAYA,2022,-
+362,Berusaha Sendiri,PAPUA BARAT DAYA,2023,-
+363,Berusaha Sendiri,PAPUA BARAT DAYA,2024,172332
+364,Berusaha Dibantu Buruh Tidak Tetap,PAPUA BARAT DAYA,2022,-
+365,Berusaha Dibantu Buruh Tidak Tetap,PAPUA BARAT DAYA,2023,-
+366,Berusaha Dibantu Buruh Tidak Tetap,PAPUA BARAT DAYA,2024,53432
+367,Berusaha Dibantu Buruh Tetap,PAPUA BARAT DAYA,2022,-
+368,Berusaha Dibantu Buruh Tetap,PAPUA BARAT DAYA,2023,-
+369,Berusaha Dibantu Buruh Tetap,PAPUA BARAT DAYA,2024,8893
+370,Buruh/Karyawan/Pegawai,PAPUA BARAT DAYA,2022,-
+371,Buruh/Karyawan/Pegawai,PAPUA BARAT DAYA,2023,-
+372,Buruh/Karyawan/Pegawai,PAPUA BARAT DAYA,2024,255083
+373,Pekerja Bebas Pertanian,PAPUA BARAT DAYA,2022,-
+374,Pekerja Bebas Pertanian,PAPUA BARAT DAYA,2023,-
+375,Pekerja Bebas Pertanian,PAPUA BARAT DAYA,2024,1797
+376,Pekerja Bebas Non Pertanian,PAPUA BARAT DAYA,2022,-
+377,Pekerja Bebas Non Pertanian,PAPUA BARAT DAYA,2023,-
+378,Pekerja Bebas Non Pertanian,PAPUA BARAT DAYA,2024,7112
+379,Pekerja Keluarga Tak Dibayar,PAPUA BARAT DAYA,2022,-
+380,Pekerja Keluarga Tak Dibayar,PAPUA BARAT DAYA,2023,-
+381,Pekerja Keluarga Tak Dibayar,PAPUA BARAT DAYA,2024,94372
+382,Total,PAPUA BARAT DAYA,2022,-
+383,Total,PAPUA BARAT DAYA,2023,-
+384,Total,PAPUA BARAT DAYA,2024,542419
+385,Berusaha Sendiri,PAPUA,2022,838790
+386,Berusaha Sendiri,PAPUA,2023,925705
+387,Berusaha Sendiri,PAPUA,2024,286874
+388,Berusaha Dibantu Buruh Tidak Tetap,PAPUA,2022,1360158
+389,Berusaha Dibantu Buruh Tidak Tetap,PAPUA,2023,1445988
+390,Berusaha Dibantu Buruh Tidak Tetap,PAPUA,2024,116845
+391,Berusaha Dibantu Buruh Tetap,PAPUA,2022,20011
+392,Berusaha Dibantu Buruh Tetap,PAPUA,2023,31820
+393,Berusaha Dibantu Buruh Tetap,PAPUA,2024,14202
+394,Buruh/Karyawan/Pegawai,PAPUA,2022,624030
+395,Buruh/Karyawan/Pegawai,PAPUA,2023,708342
+396,Buruh/Karyawan/Pegawai,PAPUA,2024,362507
+397,Pekerja Bebas Pertanian,PAPUA,2022,4562
+398,Pekerja Bebas Pertanian,PAPUA,2023,9078
+399,Pekerja Bebas Pertanian,PAPUA,2024,3667
+400,Pekerja Bebas Non Pertanian,PAPUA,2022,43793
+401,Pekerja Bebas Non Pertanian,PAPUA,2023,40987
+402,Pekerja Bebas Non Pertanian,PAPUA,2024,14785
+403,Pekerja Keluarga Tak Dibayar,PAPUA,2022,1535318
+404,Pekerja Keluarga Tak Dibayar,PAPUA,2023,1708151
+405,Pekerja Keluarga Tak Dibayar,PAPUA,2024,140293
+406,Total,PAPUA,2022,4393159
+407,Total,PAPUA,2023,4820071
+408,Total,PAPUA,2024,4085073
+409,Berusaha Sendiri,PAPUA SELATAN,2022,-
+410,Berusaha Sendiri,PAPUA SELATAN,2023,-
+411,Berusaha Sendiri,PAPUA SELATAN,2024,208942
+412,Berusaha Dibantu Buruh Tidak Tetap,PAPUA SELATAN,2022,-
+413,Berusaha Dibantu Buruh Tidak Tetap,PAPUA SELATAN,2023,-
+414,Berusaha Dibantu Buruh Tidak Tetap,PAPUA SELATAN,2024,100981
+415,Berusaha Dibantu Buruh Tetap,PAPUA SELATAN,2022,-
+416,Berusaha Dibantu Buruh Tetap,PAPUA SELATAN,2023,-
+417,Berusaha Dibantu Buruh Tetap,PAPUA SELATAN,2024,11991
+418,Buruh/Karyawan/Pegawai,PAPUA SELATAN,2022,-
+419,Buruh/Karyawan/Pegawai,PAPUA SELATAN,2023,-
+420,Buruh/Karyawan/Pegawai,PAPUA SELATAN,2024,235847
+421,Pekerja Bebas Pertanian,PAPUA SELATAN,2022,-
+422,Pekerja Bebas Pertanian,PAPUA SELATAN,2023,-
+423,Pekerja Bebas Pertanian,PAPUA SELATAN,2024,1870
+424,Pekerja Bebas Non Pertanian,PAPUA SELATAN,2022,-
+425,Pekerja Bebas Non Pertanian,PAPUA SELATAN,2023,-
+426,Pekerja Bebas Non Pertanian,PAPUA SELATAN,2024,12146
+427,Pekerja Keluarga Tak Dibayar,PAPUA SELATAN,2022,-
+428,Pekerja Keluarga Tak Dibayar,PAPUA SELATAN,2023,-
+429,Pekerja Keluarga Tak Dibayar,PAPUA SELATAN,2024,110444
+430,Total,PAPUA SELATAN,2022,-
+431,Total,PAPUA SELATAN,2023,-
+432,Total,PAPUA SELATAN,2024,681221
+433,Berusaha Sendiri,PAPUA PEGUNUNGAN,2022,-
+434,Berusaha Sendiri,PAPUA PEGUNUNGAN,2023,-
+435,Berusaha Sendiri,PAPUA PEGUNUNGAN,2024,127932
+436,Berusaha Dibantu Buruh Tidak Tetap,PAPUA PEGUNUNGAN,2022,-
+437,Berusaha Dibantu Buruh Tidak Tetap,PAPUA PEGUNUNGAN,2023,-
+438,Berusaha Dibantu Buruh Tidak Tetap,PAPUA PEGUNUNGAN,2024,104842
+439,Berusaha Dibantu Buruh Tetap,PAPUA PEGUNUNGAN,2022,-
+440,Berusaha Dibantu Buruh Tetap,PAPUA PEGUNUNGAN,2023,-
+441,Berusaha Dibantu Buruh Tetap,PAPUA PEGUNUNGAN,2024,10648
+442,Buruh/Karyawan/Pegawai,PAPUA PEGUNUNGAN,2022,-
+443,Buruh/Karyawan/Pegawai,PAPUA PEGUNUNGAN,2023,-
+444,Buruh/Karyawan/Pegawai,PAPUA PEGUNUNGAN,2024,155593
+445,Pekerja Bebas Pertanian,PAPUA PEGUNUNGAN,2022,-
+446,Pekerja Bebas Pertanian,PAPUA PEGUNUNGAN,2023,-
+447,Pekerja Bebas Pertanian,PAPUA PEGUNUNGAN,2024,0
+448,Pekerja Bebas Non Pertanian,PAPUA PEGUNUNGAN,2022,-
+449,Pekerja Bebas Non Pertanian,PAPUA PEGUNUNGAN,2023,-
+450,Pekerja Bebas Non Pertanian,PAPUA PEGUNUNGAN,2024,0
+451,Pekerja Keluarga Tak Dibayar,PAPUA PEGUNUNGAN,2022,-
+452,Pekerja Keluarga Tak Dibayar,PAPUA PEGUNUNGAN,2023,-
+453,Pekerja Keluarga Tak Dibayar,PAPUA PEGUNUNGAN,2024,124923
+454,Total,PAPUA PEGUNUNGAN,2022,-
+455,Total,PAPUA PEGUNUNGAN,2023,-
+456,Total,PAPUA PEGUNUNGAN,2024,532938
+457,Berusaha Sendiri,PAPUA TENGAH,2022,-
+458,Berusaha Sendiri,PAPUA TENGAH,2023,-
+459,Berusaha Sendiri,PAPUA TENGAH,2024,191001
+460,Berusaha Dibantu Buruh Tidak Tetap,PAPUA TENGAH,2022,-
+461,Berusaha Dibantu Buruh Tidak Tetap,PAPUA TENGAH,2023,-
+462,Berusaha Dibantu Buruh Tidak Tetap,PAPUA TENGAH,2024,113012
+463,Berusaha Dibantu Buruh Tetap,PAPUA TENGAH,2022,-
+464,Berusaha Dibantu Buruh Tetap,PAPUA TENGAH,2023,-
+465,Berusaha Dibantu Buruh Tetap,PAPUA TENGAH,2024,10838
+466,Buruh/Karyawan/Pegawai,PAPUA TENGAH,2022,-
+467,Buruh/Karyawan/Pegawai,PAPUA TENGAH,2023,-
+468,Buruh/Karyawan/Pegawai,PAPUA TENGAH,2024,236183
+469,Pekerja Bebas Pertanian,PAPUA TENGAH,2022,-
+470,Pekerja Bebas Pertanian,PAPUA TENGAH,2023,-
+471,Pekerja Bebas Pertanian,PAPUA TENGAH,2024,0
+472,Pekerja Bebas Non Pertanian,PAPUA TENGAH,2022,-
+473,Pekerja Bebas Non Pertanian,PAPUA TENGAH,2023,-
+474,Pekerja Bebas Non Pertanian,PAPUA TENGAH,2024,0
+475,Pekerja Keluarga Tak Dibayar,PAPUA TENGAH,2022,-
+476,Pekerja Keluarga Tak Dibayar,PAPUA TENGAH,2023,-
+477,Pekerja Keluarga Tak Dibayar,PAPUA TENGAH,2024,121229
+478,Total,PAPUA TENGAH,2022,-
+479,Total,PAPUA TENGAH,2023,-
+480,Total,PAPUA TENGAH,2024,669263
+481,Berusaha Sendiri,PAPUA UTARA,2022,-
+482,Berusaha Sendiri,PAPUA UTARA,2023,-
+483,Berusaha Sendiri,PAPUA UTARA,2024,203015
+484,Berusaha Dibantu Buruh Tidak Tetap,PAPUA UTARA,2022,-
+485,Berusaha Dibantu Buruh Tidak Tetap,PAPUA UTARA,2023,-
+486,Berusaha Dibantu Buruh Tidak Tetap,PAPUA UTARA,2024,104231
+487,Berusaha Dibantu Buruh Tetap,PAPUA UTARA,2022,-
+488,Berusaha Dibantu Buruh Tetap,PAPUA UTARA,2023,-
+489,Berusaha Dibantu Buruh Tetap,PAPUA UTARA,2024,10729
+490,Buruh/Karyawan/Pegawai,PAPUA UTARA,2022,-
+491,Buruh/Karyawan/Pegawai,PAPUA UTARA,2023,-
+492,Buruh/Karyawan/Pegawai,PAPUA UTARA,2024,236184
+493,Pekerja Bebas Pertanian,PAPUA UTARA,2022,-
+494,Pekerja Bebas Pertanian,PAPUA UTARA,2023,-
+495,Pekerja Bebas Pertanian,PAPUA UTARA,2024,0
+496,Pekerja Bebas Non Pertanian,PAPUA UTARA,2022,-
+497,Pekerja Bebas Non Pertanian,PAPUA UTARA,2023,-
+498,Pekerja Bebas Non Pertanian,PAPUA UTARA,2024,0
+499,Pekerja Keluarga Tak Dibayar,PAPUA UTARA,2022,-
+500,Pekerja Keluarga Tak Dibayar,PAPUA UTARA,2023,-
+501,Pekerja Keluarga Tak Dibayar,PAPUA UTARA,2024,121229
+502,Total,PAPUA UTARA,2022,-
+503,Total,PAPUA UTARA,2023,-
+504,Total,PAPUA UTARA,2024,669388
+505,Berusaha Sendiri,INDONESIA,2022,34567890
+506,Berusaha Sendiri,INDONESIA,2023,35678901
+507,Berusaha Sendiri,INDONESIA,2024,36234567
+508,Berusaha Dibantu Buruh Tidak Tetap,INDONESIA,2022,23456789
+509,Berusaha Dibantu Buruh Tidak Tetap,INDONESIA,2023,24567890
+510,Berusaha Dibantu Buruh Tidak Tetap,INDONESIA,2024,25123456
+511,Berusaha Dibantu Buruh Tetap,INDONESIA,2022,5678901
+512,Berusaha Dibantu Buruh Tetap,INDONESIA,2023,5890123
+513,Berusaha Dibantu Buruh Tetap,INDONESIA,2024,6123456
+514,Buruh/Karyawan/Pegawai,INDONESIA,2022,45678901
+515,Buruh/Karyawan/Pegawai,INDONESIA,2023,47890123
+516,Buruh/Karyawan/Pegawai,INDONESIA,2024,49567890
+517,Pekerja Bebas Pertanian,INDONESIA,2022,3456789
+518,Pekerja Bebas Pertanian,INDONESIA,2023,3567890
+519,Pekerja Bebas Pertanian,INDONESIA,2024,3623456
+520,Pekerja Bebas Non Pertanian,INDONESIA,2022,4567890
+521,Pekerja Bebas Non Pertanian,INDONESIA,2023,4789012
+522,Pekerja Bebas Non Pertanian,INDONESIA,2024,4956789
+523,Pekerja Keluarga Tak Dibayar,INDONESIA,2022,12345678
+524,Pekerja Keluarga Tak Dibayar,INDONESIA,2023,13456789
+525,Pekerja Keluarga Tak Dibayar,INDONESIA,2024,13901234
+526,Total,INDONESIA,2022,126789048
+527,Total,INDONESIA,2023,132345128
+528,Total,INDONESIA,2024,136789348

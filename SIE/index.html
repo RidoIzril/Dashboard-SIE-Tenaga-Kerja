@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Eksekutif</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            display: flex;
+            height: 100vh;
+            background-color: #f4f6f9;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 260px;
+            background: linear-gradient(180deg, #1f2a40, #2c3e50);
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .sidebar span {
+            text-align: center;
+            font-size: 12px;
+            color: #bdc3c7;
+            margin-bottom: 30px;
+            display: block;
+        }
+
+        .menu-title {
+            font-size: 13px;
+            text-transform: uppercase;
+            color: #95a5a6;
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 25px 0;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 8px;
+        }
+
+        .sidebar ul li a {
+            text-decoration: none;
+            color: #ecf0f1;
+            padding: 12px 15px;
+            display: block;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+
+        .sidebar ul li a:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: translateX(5px);
+        }
+
+        /* CONTENT */
+        .content {
+            flex-grow: 1;
+            background-color: #ecf0f1;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background-color: #ffffff;
+            padding: 15px 25px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .iframe-wrapper {
+            flex-grow: 1;
+            padding: 15px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>SIE Tenaga Kerja</h2>
+        <span>Sistem Informasi Eksekutif</span>
+
+        <div class="menu-title">Analisis Data</div>
+        <ul>
+            <li>
+                <a href="drilldown1.php" target="content-frame">
+                    📊 Drill Down Tenaga Kerja
+                </a>
+            </li>
+        </ul>
+
+        <div class="menu-title">Simulasi</div>
+        <ul>
+            <li>
+                <a href="whatif.php" target="content-frame">
+                    🔍 Analisis What-If
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        <div class="header">
+            Dashboard Eksekutif Tenaga Kerja
+        </div>
+
+        <div class="iframe-wrapper">
+            <iframe name="content-frame" src="drilldown1.php"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
